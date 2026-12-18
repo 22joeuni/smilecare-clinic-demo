@@ -1,0 +1,547 @@
+@font-face {
+    font-family: "Almarai";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./fonts/almarai-700-arabic.woff2") format("woff2");
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: "Almarai";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./fonts/almarai-700-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Almarai";
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url("./fonts/almarai-800-arabic.woff2") format("woff2");
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: "Almarai";
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url("./fonts/almarai-800-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-400-arabic.woff2") format("woff2");
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-400-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-500-arabic.woff2") format("woff2");
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-500-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-600-arabic.woff2") format("woff2");
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-600-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-700-arabic.woff2") format("woff2");
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: "IBM Plex Sans Arabic";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-sans-arabic-700-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Arabic first: the kit's Latin faces carry no Arabic glyphs, so the page sets
+   its own Arabic families through the kit's font variables. */
+:root,
+.file-card,
+body {
+    --file-font-text: "IBM Plex Sans Arabic", "Noto Sans Arabic", -apple-system, sans-serif;
+    --file-font-display: "Almarai", "IBM Plex Sans Arabic", "Noto Sans Arabic", sans-serif;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    background: var(--ds-page);
+}
+
+.file-card {
+    font-family: var(--file-font-text);
+}
+
+/* Arabic sits a little larger and looser than the kit's Latin defaults. */
+.file-card .file-title {
+    font-size: 27px;
+    line-height: 1.4;
+}
+
+@media (min-width: 768px) {
+    .file-card .file-title {
+        font-size: 34px;
+        line-height: 1.35;
+    }
+}
+
+.file-card .file-group-heading {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.file-card p,
+.file-card li,
+.file-card blockquote {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.dc-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 2px 0 22px;
+}
+
+.dc-hero-actions > *,
+.dc-actions > * {
+    flex: 1 1 auto;
+    align-self: stretch;
+    justify-content: center;
+    height: 46px;
+}
+
+.dc-hero-actions .file-button,
+.dc-actions .file-button,
+.dc-submit .file-button {
+    height: 46px;
+}
+
+@media (max-width: 520px) {
+    .dc-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+.dc-hero-photo {
+    margin: 0 -24px 10px;
+}
+
+@media (min-width: 768px) {
+    .dc-hero-photo {
+        margin-inline: -36px;
+    }
+}
+
+.dc-hero-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.dc-hero-photo figcaption {
+    margin-top: 8px;
+    padding-inline: 24px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--ds-ink-2);
+}
+
+@media (min-width: 768px) {
+    .dc-hero-photo figcaption {
+        padding-inline: 36px;
+    }
+}
+
+.dc-emergency {
+    display: grid;
+    gap: 8px;
+    justify-items: start;
+    margin: 24px 0;
+    padding: 16px 18px;
+    border: 1px solid var(--ds-hairline);
+    border-inline-start: 3px solid var(--ds-red);
+    border-radius: 14px;
+    background: var(--ds-raised);
+}
+
+.dc-emergency-tag {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--ds-red);
+}
+
+.dc-emergency-text {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.75;
+}
+
+.dc-emergency-note {
+    font-size: 12px;
+    color: var(--ds-ink-2);
+}
+
+.dc-ba-grid {
+    display: grid;
+    gap: 12px;
+}
+
+@media (min-width: 820px) {
+    .dc-ba-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.dc-ba-card {
+    padding: 14px 16px 6px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.dc-ba-title {
+    margin: 0 0 10px;
+    font-family: var(--file-font-display);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.dc-ba-line {
+    display: grid;
+    gap: 2px;
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--ds-ink-2);
+}
+
+.dc-ba-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--ds-ink-3);
+}
+
+.dc-ba-after {
+    color: var(--ds-ink);
+}
+
+.dc-ba-after .dc-ba-label {
+    color: var(--ds-teal);
+}
+
+.dc-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 18px 16px 20px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 16px;
+    background: var(--ds-raised);
+}
+
+.dc-form-intro {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--ds-ink-2);
+}
+
+.dc-form > *,
+.dc-field {
+    min-width: 0;
+}
+
+.dc-field {
+    display: grid;
+    gap: 6px;
+}
+
+.dc-form .file-control {
+    gap: 6px;
+}
+
+.dc-form .file-control-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.dc-form .file-field {
+    height: 46px;
+    border-color: var(--ds-border);
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.dc-form .file-field:focus {
+    border-color: var(--ds-teal);
+    box-shadow: 0 0 0 3px rgba(115, 168, 154, 0.18);
+}
+
+.dc-field label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ds-ink-2);
+}
+
+.dc-error {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--ds-red);
+}
+
+.dc-hint {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.8;
+    color: var(--ds-ink-2);
+}
+
+.dc-submit {
+    margin-top: 2px;
+}
+
+.dc-submit > * {
+    width: 100%;
+    align-self: stretch;
+    justify-content: center;
+}
+
+.dc-message {
+    padding: 12px 14px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 12px;
+    background: #fff;
+    font-size: 13.5px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.dc-message-label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    color: var(--ds-ink-3);
+}
+
+.dc-doctor {
+    display: grid;
+    gap: 18px;
+    margin-bottom: 6px;
+}
+
+@media (min-width: 820px) {
+    .dc-doctor {
+        grid-template-columns: 300px 1fr;
+        align-items: start;
+        gap: 24px;
+    }
+}
+
+.dc-portrait {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.dc-doctor-body {
+    display: grid;
+    gap: 12px;
+}
+
+.dc-reviews {
+    display: grid;
+    gap: 12px;
+}
+
+@media (min-width: 820px) {
+    .dc-reviews {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.dc-review {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 16px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.dc-stars {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--ds-ochre);
+}
+
+.dc-quote {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.9;
+}
+
+.dc-review-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--ds-ink-2);
+}
+
+.dc-review-name {
+    font-weight: 600;
+    color: var(--ds-ink);
+}
+
+.dc-review-meta span + span::before {
+    content: "·";
+    margin-inline-end: 6px;
+    color: var(--ds-ink-4);
+}
+
+.dc-faq-item {
+    border-bottom: 1px solid var(--ds-hairline);
+}
+
+.dc-faq-item:first-child {
+    border-top: 1px solid var(--ds-hairline);
+}
+
+.dc-faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 44px;
+    padding: 12px 0;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    cursor: pointer;
+    list-style: none;
+}
+
+.dc-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.dc-faq-item summary::after {
+    content: "+";
+    flex: none;
+    font-size: 18px;
+    color: var(--ds-ink-3);
+}
+
+.dc-faq-item[open] summary::after {
+    content: "−";
+}
+
+.dc-faq-item p {
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--ds-ink-2);
+}
+
+.dc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 4px 0 16px;
+}
+
+.dc-actions > * {
+    flex: 1 1 auto;
+    justify-content: center;
+}
+
+@media (max-width: 520px) {
+    .dc-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+.dc-note {
+    margin: 12px 0 0;
+    font-size: 12.5px;
+    line-height: 1.8;
+    color: var(--ds-ink-2);
+}
+
+/* Choice chips: equal-width grid rows instead of ragged flex wrap. */
+.dc-days .file-choice-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+}
+
+.dc-slots .file-choice-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(66px, 1fr));
+}
+
+.dc-days .file-choice-row > *,
+.dc-slots .file-choice-row > * {
+    width: 100%;
+    justify-content: center;
+}
